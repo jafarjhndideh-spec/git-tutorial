@@ -1,1 +1,1 @@
-console.log("Jafar Jahandideh Web Developer");
+console.log("Jafar Jahandideh");
